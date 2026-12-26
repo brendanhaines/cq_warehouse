@@ -1419,7 +1419,7 @@ class Screw(ABC, Solid):
         length: float,
         fastener_type: str,
         hand: Optional[Literal["right", "left"]] = "right",
-        simple: Optional[bool] = True,
+        simple: bool = True,
         socket_clearance: Optional[float] = 6 * MM,
     ):
         """Parse Screw input parameters"""
@@ -1636,7 +1636,7 @@ class ButtonHeadScrew(Screw):
     fastener_type: str
         iso7380_1 - Hexagon socket button head screws
     hand: Optional[Literal["right", "left"]] = "right"
-    simple: Optional[bool] = True
+    simple: bool = True
     """
 
     fastener_data = read_fastener_parameters_from_csv("button_head_parameters.csv")
@@ -1666,7 +1666,7 @@ class ButtonHeadWithCollarScrew(Screw):
     fastener_type: str
         iso7380_2 - Hexagon socket button head screws with collar
     hand: Optional[Literal["right", "left"]] = "right"
-    simple: Optional[bool] = True
+    simple: bool = True
     """
 
     fastener_data = read_fastener_parameters_from_csv(
@@ -1716,7 +1716,7 @@ class CheeseHeadScrew(Screw):
         iso7048 - Cross-recessed cheese head screws
         iso14580 - Hexalobular socket cheese head screws
     hand: Optional[Literal["right", "left"]] = "right"
-    simple: Optional[bool] = True
+    simple: bool = True
     """
 
     fastener_data = read_fastener_parameters_from_csv("cheese_head_parameters.csv")
@@ -1750,7 +1750,7 @@ class CounterSunkScrew(Screw):
         iso14581 - Hexalobular socket countersunk flat head screws
         iso14582 - Hexalobular socket countersunk flat head screws, high head
     hand: Optional[Literal["right", "left"]] = "right"
-    simple: Optional[bool] = True
+    simple: bool = True
     """
 
     fastener_data = read_fastener_parameters_from_csv("countersunk_head_parameters.csv")
@@ -1799,7 +1799,7 @@ class HexHeadScrew(Screw):
         iso4014 - Hexagon head bolt
         iso4017 - Hexagon head screws
     hand: Optional[Literal["right", "left"]] = "right"
-    simple: Optional[bool] = True
+    simple: bool = True
     socket_clearance: Optional[float] = 6 * MM
     """
 
@@ -1846,7 +1846,7 @@ class HexHeadWithFlangeScrew(Screw):
         en1662 - Hexagon bolts with flange small series
         en1665 - Hexagon head bolts with flange
     hand: Optional[Literal["right", "left"]] = "right"
-    simple: Optional[bool] = True
+    simple: bool = True
     socket_clearance: Optional[float] = 6 * MM
     """
 
@@ -1903,7 +1903,7 @@ class PanHeadScrew(Screw):
         iso14583 - Hexalobular socket pan head screws
         asme_b_18.6.3 - Type 1 Cross Recessed Pan Head Machine Screws
     hand: Optional[Literal["right", "left"]] = "right"
-    simple: Optional[bool] = True
+    simple: bool = True
     """
 
     fastener_data = read_fastener_parameters_from_csv("pan_head_parameters.csv")
@@ -1935,7 +1935,7 @@ class PanHeadWithCollarScrew(Screw):
     fastener_type: str
         din967 - Cross recessed pan head screws with collar
     hand: Optional[Literal["right", "left"]] = "right"
-    simple: Optional[bool] = True
+    simple: bool = True
     """
 
     fastener_data = read_fastener_parameters_from_csv(
@@ -1969,7 +1969,7 @@ class RaisedCheeseHeadScrew(Screw):
     fastener_type: str
         iso7045 - Cross recessed raised cheese head screws
     hand: Optional[Literal["right", "left"]] = "right"
-    simple: Optional[bool] = True
+    simple: bool = True
     """
 
     fastener_data = read_fastener_parameters_from_csv(
@@ -2003,7 +2003,7 @@ class RaisedCounterSunkOvalHeadScrew(Screw):
         iso7047 - Cross recessed raised countersunk head screws
         iso14584 - Hexalobular socket raised countersunk head screws
     hand: Optional[Literal["right", "left"]] = "right"
-    simple: Optional[bool] = True
+    simple: bool = True
     """
 
     fastener_data = read_fastener_parameters_from_csv(
@@ -2054,7 +2054,7 @@ class SetScrew(Screw):
     fastener_type: str
         iso4026 - Hexagon socket set screws with flat point
     hand: Optional[Literal["right", "left"]] = "right"
-    simple: Optional[bool] = True
+    simple: bool = True
     """
 
     fastener_data = read_fastener_parameters_from_csv("setscrew_parameters.csv")
@@ -2113,7 +2113,7 @@ class SocketHeadCapScrew(Screw):
     fastener_type: str
         iso4762 - Hexagon socket head cap screws
     hand: Optional[Literal["right", "left"]] = "right"
-    simple: Optional[bool] = True
+    simple: bool = True
     """
 
     fastener_data = read_fastener_parameters_from_csv("socket_head_cap_parameters.csv")
